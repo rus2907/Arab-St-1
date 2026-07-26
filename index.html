@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Arab Station | Halal Shawarma &amp; Grill, Chennai</title>
+<meta name="description" content="The Arab Station — halal, spit-fire shawarma and Arabian grills across six locations in Chennai: Padur, Thazhambur, Semmancheri, Perungudi, Pallikaranai and Sholinganallur.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "The Arab Station",
+  "servesCuisine": ["Arabian", "Shawarma", "Grill", "Indian"],
+  "priceRange": "₹₹",
+  "telephone": "+91-8939009933",
+  "acceptsReservations": "False",
+  "areaServed": "Chennai, Tamil Nadu",
+  "hasMenu": "#menu",
+  "location": [
+    {"@type":"Place","name":"The Arab Station - Padur","address":"King Food Street, Padur, Chennai, Tamil Nadu"},
+    {"@type":"Place","name":"The Arab Station - Padur (OMR)","address":"250, OMR Rd, Padur, Senganmal, Tamil Nadu 603103"},
+    {"@type":"Place","name":"The Arab Station - Thazhambur","address":"Palandi Amman Street, Thazhambur, Chennai, Tamil Nadu"},
+    {"@type":"Place","name":"The Arab Station - Semmancheri (Riane Food Court)","address":"Karanai Main Rd, Arasankalani, Semmancheri, Chennai, Tamil Nadu 600130"},
+    {"@type":"Place","name":"The Arab Station - Semmancheri (Rajiv Gandhi Salai)","address":"137, Rajiv Gandhi Salai, Semmancheri, Chennai, Tamil Nadu 600119"},
+    {"@type":"Place","name":"The Arab Station - Perungudi","address":"Venkateswara Colony, Nehru Nagar, Perungudi, Chennai, Tamil Nadu 600041"},
+    {"@type":"Place","name":"The Arab Station - Pallikaranai (Ganesh Avenue)","address":"200 Feet Radial Road, Opposite Reliance Trends, Ganesh Avenue, Narayanapuram, Pallikaranai, Chennai, Tamil Nadu"},
+    {"@type":"Place","name":"The Arab Station - Pallikaranai (Rose Avenue)","address":"Rose Avenue, Pallikaranai, Chennai, Tamil Nadu 600100"},
+    {"@type":"Place","name":"The Arab Station - Sholinganallur","address":"Krishnaveni Nagar, Sholinganallur, Chennai, Tamil Nadu 600119"}
+  ]
+}
+</script>
+<style>
+  :root{
+    --bg:#100e0d;
+    --bg-elev:#1a1615;
+    --bg-elev-2:#221c1a;
+    --red:#af1327;
+    --red-hover:#c81a30;
+    --gold:#c99348;
+    --cream:#f2ead9;
+    --muted:#a99b8c;
+    --line:rgba(242,234,217,0.12);
+    --radius:10px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--bg);
+    color:var(--cream);
+    font-family:'Inter',sans-serif;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    padding-bottom:64px;
+  }
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  ul{list-style:none;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px;}
+  h1,h2,h3{font-family:'Playfair Display',serif;font-weight:700;letter-spacing:0.2px;}
+  section{scroll-margin-top:98px;}
+
+  /* ---- utility strip ---- */
+  .utility-bar{
+    background:var(--red);color:#fff;font-size:13px;font-weight:600;
+  }
+  .utility-bar .wrap{
+    display:flex;justify-content:space-between;align-items:center;
+    padding:8px 24px;gap:16px;flex-wrap:wrap;
+  }
+  .utility-bar a{display:inline-flex;align-items:center;gap:6px;}
+  .utility-bar a:hover{text-decoration:underline;}
+
+  /* ---- header ---- */
+  header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(16,14,13,0.96);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:8px 24px;max-width:1180px;margin:0 auto;
+  }
+  .nav img{height:42px;width:auto;}
+  .nav ul{display:flex;gap:26px;align-items:center;}
+  .nav a.navlink{font-size:14.5px;font-weight:600;color:var(--muted);transition:color .2s;}
+  .nav a.navlink:hover{color:var(--cream);}
+  .nav .btn-nav{
+    background:var(--red);color:#fff;padding:9px 18px;border-radius:6px;font-size:14px;font-weight:600;
+  }
+  .nav .btn-nav:hover{background:var(--red-hover);}
+  .nav-toggle{display:none;background:none;border:none;color:var(--cream);font-size:24px;cursor:pointer;}
+
+  /* ---- hero ---- */
+  .hero{padding:56px 0 0;}
+  .hero-inner{
+    display:grid;grid-template-columns:1.05fr 0.95fr;gap:44px;align-items:center;
+    padding:20px 0 56px;
+  }
+  .hero-eyebrow{color:var(--gold);font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:14px;}
+  .hero h1{font-size:44px;line-height:1.15;color:var(--cream);margin-bottom:16px;}
+  .hero p.tagline{color:var(--muted);font-size:16.5px;max-width:480px;margin-bottom:10px;}
+  .price-cue{
+    display:inline-block;font-size:14px;font-weight:700;color:var(--gold);
+    border:1px solid rgba(201,147,72,0.4);border-radius:6px;padding:6px 14px;margin-bottom:26px;
+  }
+  .hero-ctas{display:flex;gap:14px;flex-wrap:wrap;}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:6px;
+    font-weight:700;font-size:15px;letter-spacing:0.2px;
+    transition:background .18s ease, border-color .18s ease;
+  }
+  .btn-primary{background:var(--red);color:#fff;}
+  .btn-primary:hover{background:var(--red-hover);}
+  .btn-outline{border:1px solid var(--muted);color:var(--cream);}
+  .btn-outline:hover{border-color:var(--gold);color:var(--gold);}
+  .btn svg{width:16px;height:16px;flex-shrink:0;}
+
+  .photo-placeholder{
+    aspect-ratio:4/3;border-radius:var(--radius);
+    background:var(--bg-elev);border:1px dashed var(--line);
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    gap:10px;color:var(--muted);text-align:center;padding:20px;
+  }
+  .photo-placeholder svg{width:34px;height:34px;opacity:0.6;}
+  .photo-placeholder span{font-size:13px;font-weight:600;max-width:220px;}
+  .photo-placeholder.small{aspect-ratio:1/1;}
+
+  /* ---- section shells ---- */
+  .section-pad{padding:70px 0;}
+  .section-pad.tight{padding:56px 0;}
+  .alt-bg{background:var(--bg-elev);}
+  .section-head{max-width:640px;margin:0 0 40px;}
+  .section-head.center{margin:0 auto 40px;text-align:center;}
+  .eyebrow{color:var(--gold);font-size:12.5px;letter-spacing:2.5px;text-transform:uppercase;font-weight:700;margin-bottom:10px;}
+  .section-head h2{font-size:34px;color:var(--cream);margin-bottom:10px;}
+  .section-head p{color:var(--muted);font-size:15px;}
+
+  /* ---- popular picks ---- */
+  .picks-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;}
+  .pick-card{background:var(--bg-elev);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+  .pick-card .photo-placeholder{border-radius:0;border:none;border-bottom:1px solid var(--line);aspect-ratio:5/4;}
+  .pick-body{padding:16px 18px;}
+  .pick-top{display:flex;justify-content:space-between;gap:10px;align-items:baseline;margin-bottom:6px;}
+  .pick-name{font-family:'Playfair Display',serif;font-weight:700;font-size:17px;}
+  .pick-price{color:var(--gold);font-weight:700;font-size:15px;white-space:nowrap;}
+  .pick-tag{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.8px;}
+  .tag-veg{color:#7fbf7f;}
+  .tag-nonveg{color:#e08487;}
+  .tag-egg{color:var(--gold);}
+
+  /* ---- menu tabs ---- */
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:32px;}
+  .tab{
+    background:var(--bg-elev);border:1px solid var(--line);color:var(--muted);
+    padding:9px 18px;border-radius:6px;font-size:13.5px;font-weight:600;cursor:pointer;
+    transition:all .16s ease;
+  }
+  .tab:hover{border-color:var(--red);color:var(--cream);}
+  .tab.active{background:var(--red);border-color:var(--red);color:#fff;}
+
+  .menu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;}
+  .item-card{
+    background:var(--bg-elev);border:1px solid var(--line);border-radius:var(--radius);
+    padding:20px;display:none;flex-direction:column;gap:8px;
+  }
+  .item-card.show{display:flex;}
+  .item-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;}
+  .item-name{font-family:'Playfair Display',serif;font-weight:700;font-size:16.5px;color:var(--cream);line-height:1.3;}
+  .item-price{font-weight:700;color:var(--gold);white-space:nowrap;font-size:15px;}
+  .item-desc{font-size:13px;color:var(--muted);line-height:1.55;}
+  .dot-row{display:flex;align-items:center;gap:7px;font-size:11px;text-transform:uppercase;letter-spacing:0.8px;font-weight:700;}
+  .dot{width:8px;height:8px;border-radius:2px;display:inline-block;}
+  .dot.veg{background:#3f8f3f;}
+  .dot.nonveg{background:var(--red);}
+  .dot.egg{background:var(--gold);}
+
+  /* ---- location & hours ---- */
+  .loc-top{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-bottom:44px;}
+  .map-embed{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);height:100%;min-height:300px;}
+  .map-embed iframe{width:100%;height:100%;min-height:300px;border:0;display:block;}
+  .hours-card{background:var(--bg-elev);border:1px solid var(--line);border-radius:var(--radius);padding:26px;}
+  .hours-card h3{font-size:19px;margin-bottom:16px;}
+  .hours-row{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed var(--line);font-size:14px;}
+  .hours-row:last-of-type{border-bottom:none;}
+  .hours-row span:first-child{color:var(--muted);}
+  .hours-row span:last-child{font-weight:600;}
+  .contact-actions{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap;}
+
+  .loc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;}
+  .loc-card{background:var(--bg-elev);border:1px solid var(--line);border-radius:var(--radius);padding:20px;}
+  .loc-area{font-family:'Playfair Display',serif;font-size:18px;color:var(--cream);margin-bottom:8px;display:flex;align-items:center;justify-content:space-between;gap:8px;}
+  .loc-count{font-family:'Inter',sans-serif;font-size:10.5px;font-weight:700;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:3px 10px;letter-spacing:0.5px;text-transform:uppercase;}
+  .loc-addr-block{margin-bottom:12px;}
+  .loc-addr-block:last-child{margin-bottom:0;}
+  .loc-addr-block + .loc-addr-block{padding-top:12px;border-top:1px dashed var(--line);}
+  .loc-addr{font-size:13px;color:var(--muted);line-height:1.6;margin-bottom:8px;}
+  .loc-directions{font-size:12.5px;font-weight:700;color:var(--gold);display:inline-flex;align-items:center;gap:5px;}
+  .loc-directions:hover{color:#dcac60;}
+  .loc-directions svg{width:13px;height:13px;}
+
+  /* ---- about ---- */
+  .about-grid{display:grid;grid-template-columns:0.9fr 1.1fr;gap:44px;align-items:center;}
+  .about-grid p{color:var(--muted);font-size:15px;margin-bottom:14px;}
+  .about-badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px;}
+  .about-badge{border:1px solid var(--line);border-radius:6px;padding:10px 14px;font-size:13px;font-weight:600;color:var(--cream);display:flex;align-items:center;gap:8px;}
+  .about-badge svg{width:16px;height:16px;color:var(--gold);}
+
+  /* ---- social proof ---- */
+  .social-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;}
+  .social-card{
+    background:var(--bg-elev);border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px;display:flex;flex-direction:column;align-items:flex-start;gap:10px;
+    transition:border-color .18s ease;
+  }
+  .social-card:hover{border-color:var(--gold);}
+  .social-card svg{width:26px;height:26px;color:var(--gold);}
+  .social-card .s-name{font-weight:700;font-size:15px;}
+  .social-card .s-sub{font-size:12.5px;color:var(--muted);}
+
+  /* ---- footer ---- */
+  footer{border-top:1px solid var(--line);padding:44px 0 26px;background:var(--bg-elev);}
+  .footer-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px;margin-bottom:30px;}
+  .footer-grid img{height:38px;margin-bottom:14px;}
+  .footer-grid p{color:var(--muted);font-size:13.5px;}
+  .footer-col h4{font-size:13px;text-transform:uppercase;letter-spacing:1px;color:var(--gold);margin-bottom:14px;}
+  .footer-col a{display:block;color:var(--muted);font-size:13.5px;padding:5px 0;}
+  .footer-col a:hover{color:var(--cream);}
+  .footer-bottom{border-top:1px solid var(--line);padding-top:20px;text-align:center;font-size:12.5px;color:var(--muted);}
+
+  /* ---- mobile sticky action bar ---- */
+  .mobile-bar{
+    display:none;position:fixed;bottom:0;left:0;right:0;z-index:70;
+    background:var(--bg-elev);border-top:1px solid var(--line);
+    padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+    gap:8px;
+  }
+  .mobile-bar a{
+    flex:1;display:flex;align-items:center;justify-content:center;gap:6px;
+    padding:11px 8px;border-radius:6px;font-size:13px;font-weight:700;
+  }
+  .mobile-bar a.call{background:var(--red);color:#fff;}
+  .mobile-bar a.dir{border:1px solid var(--line);color:var(--cream);}
+  .mobile-bar a.menu-link{border:1px solid var(--line);color:var(--cream);}
+  .mobile-bar svg{width:15px;height:15px;}
+
+  @media (max-width:860px){
+    .hero-inner{grid-template-columns:1fr;}
+    .hero h1{font-size:34px;}
+    .about-grid{grid-template-columns:1fr;}
+    .loc-top{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr;gap:24px;}
+  }
+  @media (max-width:720px){
+    .nav ul{
+      position:absolute;top:100%;left:0;right:0;background:var(--bg);
+      flex-direction:column;align-items:stretch;gap:0;display:none;
+      border-bottom:1px solid var(--line);padding:6px 0;
+    }
+    .nav ul.open{display:flex;}
+    .nav ul li{border-top:1px solid var(--line);}
+    .nav ul li:first-child{border-top:none;}
+    .nav ul a.navlink{display:block;padding:14px 24px;}
+    .nav ul li .btn-nav{margin:10px 24px;text-align:center;}
+    .nav-toggle{display:block;}
+    .section-head h2{font-size:27px;}
+    .mobile-bar{display:flex;}
+    body{padding-bottom:0;}
+    .utility-bar .wrap{font-size:12px;justify-content:center;text-align:center;}
+  }
+</style>
+</head>
+<body>
+
+<div class="utility-bar">
+  <div class="wrap">
+    <a href="#locations">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      0893 900 9933
+    </a>
+    <span>Halal &middot; Spit-fire shawarma &middot; 6 locations across Chennai</span>
+    <a href="#locations">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      Find your nearest branch
+    </a>
+  </div>
+</div>
+
+<header>
+  <nav class="nav">
+    <a href="#home"><img src="logo.png" alt="The Arab Station"></a>
+    <ul id="navMenu">
+      <li><a class="navlink" href="#home">Home</a></li>
+      <li><a class="navlink" href="#menu">Menu</a></li>
+      <li><a class="navlink" href="#locations">Location</a></li>
+      <li><a class="navlink" href="#about">About</a></li>
+      <li><a class="btn-nav" href="#locations">Order Now</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">&#9776;</button>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="wrap hero-inner">
+    <div>
+      <div class="hero-eyebrow">Halal &middot; Spit-Fire Grill</div>
+      <h1>Shawarma, wrapped hot,<br>fresh off the spit.</h1>
+      <p class="tagline">Arabian shawarma and grills made Indian-street-food fast. Six kitchens across Chennai, one fire.</p>
+      <div class="price-cue">Shawarma from &#8377;133</div>
+      <div class="hero-ctas">
+        <a href="#locations" class="btn btn-primary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          Order Now
+        </a>
+        <a href="#locations" class="btn btn-outline">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Get Directions
+        </a>
+        <a href="#menu" class="btn btn-outline">View Menu</a>
+      </div>
+    </div>
+    <div class="photo-placeholder">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7 9.5 4h5L16 7"/><circle cx="12" cy="13.5" r="3.5"/></svg>
+      <span>Hero photo &mdash; swap this box for a wide shot of your best shawarma or the counter in action.</span>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad" id="popular">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Guest Favourites</div>
+      <h2>Popular Picks</h2>
+      <p>A good place to start if it's your first visit.</p>
+    </div>
+    <div class="picks-grid">
+      <div class="pick-card">
+        <div class="photo-placeholder small"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7 9.5 4h5L16 7"/><circle cx="12" cy="13.5" r="3.5"/></svg><span>Photo</span></div>
+        <div class="pick-body">
+          <div class="pick-top"><span class="pick-name">Regular Shawarma</span><span class="pick-price">&#8377;163</span></div>
+          <div class="pick-tag tag-nonveg">Non-Veg</div>
+        </div>
+      </div>
+      <div class="pick-card">
+        <div class="photo-placeholder small"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7 9.5 4h5L16 7"/><circle cx="12" cy="13.5" r="3.5"/></svg><span>Photo</span></div>
+        <div class="pick-body">
+          <div class="pick-top"><span class="pick-name">Special Shawarma</span><span class="pick-price">&#8377;186</span></div>
+          <div class="pick-tag tag-nonveg">Non-Veg</div>
+        </div>
+      </div>
+      <div class="pick-card">
+        <div class="photo-placeholder small"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7 9.5 4h5L16 7"/><circle cx="12" cy="13.5" r="3.5"/></svg><span>Photo</span></div>
+        <div class="pick-body">
+          <div class="pick-top"><span class="pick-name">Full Meat Shawarma</span><span class="pick-price">&#8377;215</span></div>
+          <div class="pick-tag tag-nonveg">Non-Veg</div>
+        </div>
+      </div>
+      <div class="pick-card">
+        <div class="photo-placeholder small"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7 9.5 4h5L16 7"/><circle cx="12" cy="13.5" r="3.5"/></svg><span>Photo</span></div>
+        <div class="pick-body">
+          <div class="pick-top"><span class="pick-name">Al Faham Chicken</span><span class="pick-price">&#8377;321</span></div>
+          <div class="pick-tag tag-nonveg">Non-Veg</div>
+        </div>
+      </div>
+      <div class="pick-card">
+        <div class="photo-placeholder small"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7 9.5 4h5L16 7"/><circle cx="12" cy="13.5" r="3.5"/></svg><span>Photo</span></div>
+        <div class="pick-body">
+          <div class="pick-top"><span class="pick-name">Special Chicken Shawarma Plate</span><span class="pick-price">&#8377;320</span></div>
+          <div class="pick-tag tag-nonveg">Non-Veg</div>
+        </div>
+      </div>
+      <div class="pick-card">
+        <div class="photo-placeholder small"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7 9.5 4h5L16 7"/><circle cx="12" cy="13.5" r="3.5"/></svg><span>Photo</span></div>
+        <div class="pick-body">
+          <div class="pick-top"><span class="pick-name">Veg Chipotle</span><span class="pick-price">&#8377;133</span></div>
+          <div class="pick-tag tag-veg">Veg</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad alt-bg" id="menu">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">On The Grill</div>
+      <h2>Full Menu</h2>
+      <p>Every shawarma is cooked on a spit fire and wrapped fresh to order.</p>
+    </div>
+
+    <div class="tabs" id="tabBar">
+      <button class="tab active" data-cat="regular">Regular Shawarma</button>
+      <button class="tab" data-cat="veg">Veg Shawarma</button>
+      <button class="tab" data-cat="special">Special Shawarma</button>
+      <button class="tab" data-cat="fullmeat">Full Meat Shawarma</button>
+      <button class="tab" data-cat="plate">Shawarma Plate</button>
+      <button class="tab" data-cat="grill">Grilled Chicken</button>
+      <button class="tab" data-cat="addon">Add On</button>
+    </div>
+
+    <div class="menu-grid" id="menuGrid"></div>
+  </div>
+</section>
+
+<section class="section-pad" id="locations">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Visit Us</div>
+      <h2>Location &amp; Hours</h2>
+      <p>Nearest branch: Semmancheri, Rajiv Gandhi Salai.</p>
+    </div>
+
+    <div class="loc-top">
+      <div class="map-embed">
+        <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=137,+Rajiv+Gandhi+Salai,+Semmancheri,+Chennai,+Tamil+Nadu+600119&output=embed"
+          title="The Arab Station - Semmancheri"></iframe>
+      </div>
+      <div class="hours-card">
+        <h3>Opening Hours</h3>
+        <div class="hours-row"><span>Monday &ndash; Friday</span><span>[Add hours]</span></div>
+        <div class="hours-row"><span>Saturday &ndash; Sunday</span><span>[Add hours]</span></div>
+        <div class="contact-actions">
+          <a href="#locations" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call to Order
+          </a>
+          <a href="#loc-semmancheri" class="btn btn-outline">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Get Directions
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="loc-grid">
+      <div class="loc-card">
+        <div class="loc-area" id="loc-padur">Padur <span class="loc-count">2 branches</span></div>
+        <div class="loc-addr-block">
+          <div class="loc-addr">King Food Street, Padur, Chennai, Tamil Nadu.</div>
+          <a class="loc-directions" href="#loc-padur">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Directions
+          </a>
+        </div>
+        <div class="loc-addr-block">
+          <div class="loc-addr">250, OMR Rd, Padur, Senganmal, Tamil Nadu 603103.</div>
+          <a class="loc-directions" href="#loc-padur">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Directions
+          </a>
+        </div>
+      </div>
+
+      <div class="loc-card">
+        <div class="loc-area" id="loc-thazhambur">Thazhambur</div>
+        <div class="loc-addr-block">
+          <div class="loc-addr">Palandi Amman Street, Thazhambur, Chennai, Tamil Nadu.</div>
+          <a class="loc-directions" href="#loc-thazhambur">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Directions
+          </a>
+        </div>
+      </div>
+
+      <div class="loc-card">
+        <div class="loc-area" id="loc-semmancheri">Semmancheri <span class="loc-count">2 branches</span></div>
+        <div class="loc-addr-block">
+          <div class="loc-addr">Riane Food Court, Karanai Main Rd, Arasankalani, Semmancheri, Chennai, Tamil Nadu 600130.</div>
+          <a class="loc-directions" href="#loc-semmancheri">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Directions
+          </a>
+        </div>
+        <div class="loc-addr-block">
+          <div class="loc-addr">137, Rajiv Gandhi Salai, Semmancheri, Chennai, Greater Chennai, Tamil Nadu 600119.</div>
+          <a class="loc-directions" href="#loc-semmancheri">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Directions
+          </a>
+        </div>
+      </div>
+
+      <div class="loc-card">
+        <div class="loc-area" id="loc-perungudi">Perungudi</div>
+        <div class="loc-addr-block">
+          <div class="loc-addr">Venkateswara Colony, Nehru Nagar, Perungudi, Chennai, Greater Chennai, Tamil Nadu 600041.</div>
+          <a class="loc-directions" href="#loc-perungudi">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Directions
+          </a>
+        </div>
+      </div>
+
+      <div class="loc-card">
+        <div class="loc-area" id="loc-pallikaranai">Pallikaranai <span class="loc-count">2 branches</span></div>
+        <div class="loc-addr-block">
+          <div class="loc-addr">Tender Kebabs, 200 Feet Radial Road, Opposite Reliance Trends, Ganesh Avenue, Narayanapuram, Pallikaranai, Chennai, Tamil Nadu.</div>
+          <a class="loc-directions" href="#loc-pallikaranai">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Directions
+          </a>
+        </div>
+        <div class="loc-addr-block">
+          <div class="loc-addr">Near Ganesh Avenue, next to MAX Fashion, Rose Avenue, Pallikaranai, Chennai, Tamil Nadu 600100.</div>
+          <a class="loc-directions" href="#loc-pallikaranai">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Directions
+          </a>
+        </div>
+      </div>
+
+      <div class="loc-card">
+        <div class="loc-area" id="loc-sholinganallur">Sholinganallur</div>
+        <div class="loc-addr-block">
+          <div class="loc-addr">Krishnaveni Nagar, Sholinganallur, Chennai, Greater Chennai, Tamil Nadu 600119.</div>
+          <a class="loc-directions" href="#loc-sholinganallur">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Directions
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad alt-bg" id="about">
+  <div class="wrap about-grid">
+    <div class="photo-placeholder">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 3a2.83 2.83 0 0 1 4 4L7.5 20.5 2 22l1.5-5.5z"/></svg>
+      <span>Shop-vibe photo &mdash; swap this box for a picture of the counter, the grill, or the team.</span>
+    </div>
+    <div>
+      <div class="eyebrow">Our Story</div>
+      <h2 style="font-size:32px;margin-bottom:16px;">Built around the spit fire</h2>
+      <p>The Arab Station started as one shawarma counter and grew, one street at a time, into six kitchens across Chennai's OMR belt. The idea never changed: marinate the chicken properly, cook it slow on a spit fire, and wrap it hot the moment it's ordered.</p>
+      <p>Every branch runs on the same halal-certified kitchen standards, so whichever corner of the city you're in, the shawarma tastes like it should.</p>
+      <div class="about-badges">
+        <div class="about-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 5v6c0 5 3.5 9 8 11 4.5-2 8-6 8-11V5z"/></svg>100% Halal</div>
+        <div class="about-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>Spit-fire cooked</div>
+        <div class="about-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>6 locations</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-pad tight" id="social">
+  <div class="wrap">
+    <div class="section-head center">
+      <div class="eyebrow">Stay in Touch</div>
+      <h2>Find Us Online</h2>
+      <p>Follow along, order online, or leave us a review.</p>
+    </div>
+    <div class="social-grid">
+      <a class="social-card" href="#social">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+        <span class="s-name">Instagram</span>
+        <span class="s-sub">[Add your @handle]</span>
+      </a>
+      <a class="social-card" href="#social">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="s-name">Order on Swiggy / Zomato</span>
+        <span class="s-sub">[Add delivery link]</span>
+      </a>
+      <a class="social-card" href="#social">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m12 2 2.9 6.3L22 9l-5 4.9L18.2 21 12 17.3 5.8 21 7 13.9 2 9l7.1-.7z"/></svg>
+        <span class="s-name">Reviews on Google</span>
+        <span class="s-sub">[Add your Google listing link]</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <img src="logo.png" alt="The Arab Station">
+        <p>Halal, spit-fire shawarma and Arabian grills across six locations in Chennai.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#locations">Location</a>
+        <a href="#about">About</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="#locations">0893 900 9933</a>
+        <a href="#locations">6 locations across Chennai</a>
+        <a href="#social">[Add Instagram]</a>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 The Arab Station. All rights reserved.</div>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="call" href="#locations">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Call
+  </a>
+  <a class="dir" href="#loc-semmancheri">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+    Directions
+  </a>
+  <a class="menu-link" href="#menu">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    Menu
+  </a>
+</div>
+
+<script>
+const menuData = {
+  regular: [
+    {name:"Fiery Green Regular Shawarma", price:186, desc:"Tender marinated chicken cooked on a spit fire, wrapped in pita with creamy garlic sauce, fries, cabbage and tomatoes.", type:"nonveg"},
+    {name:"Regular BBQ Chicken Shawarma", price:186, desc:"Tender marinated chicken cooked on a spit fire, wrapped in pita with creamy garlic sauce, fries, cabbage and tomatoes.", type:"nonveg"},
+    {name:"Regular Cheesy Jalapeno Shawarma", price:186, desc:"Tender marinated chicken cooked on a spit fire, wrapped in pita with creamy garlic sauce, fries, cabbage and tomatoes.", type:"nonveg"},
+    {name:"Regular Chipotle Shawarma", price:186, desc:"Tender marinated chicken cooked on a spit fire, wrapped in pita with creamy garlic sauce, fries, cabbage and tomatoes.", type:"nonveg"},
+    {name:"Regular Peri Peri Chicken Shawarma", price:186, desc:"Tender marinated chicken cooked on a spit fire, wrapped in pita with creamy garlic sauce, fries, cabbage and tomatoes.", type:"nonveg"},
+    {name:"Regular Shawarma", price:163, desc:"Tender marinated chicken cooked on a spit fire, wrapped in pita with creamy garlic sauce, fries, cabbage and tomatoes.", type:"nonveg"},
+    {name:"Regular Tex Mex Chicken Shawarma", price:186, desc:"Tender marinated chicken cooked on a spit fire, wrapped in pita with creamy garlic sauce, fries, cabbage and tomatoes.", type:"nonveg"}
+  ],
+  veg: [
+    {name:"Veg BBQ Shawarma", price:133, desc:"Fresh vegetables in mayonnaise, wrapped in warm pita.", type:"veg"},
+    {name:"Veg Cheesy Jalapeno Shawarma", price:133, desc:"Fresh vegetables in mayonnaise, wrapped in warm pita.", type:"veg"},
+    {name:"Veg Peri Peri Shawarma", price:140, desc:"Fresh vegetables in egg mayonnaise, wrapped in warm pita.", type:"egg"},
+    {name:"Veg Tex-Mex Shawarma", price:133, desc:"Fresh vegetables in mayonnaise, wrapped in warm pita.", type:"veg"},
+    {name:"Veg Chipotle", price:133, desc:"Fresh vegetables in mayonnaise, wrapped in warm pita.", type:"veg"}
+  ],
+  special: [
+    {name:"Fiery Green Special Shawarma", price:215, desc:"Amazingly flavourful and vibrant non-veg shawarma bursting with fiery green goodness.", type:"nonveg"},
+    {name:"Special BBQ Shawarma", price:215, desc:"Tender marinated chicken on a spit fire, wrapped in pita with creamy garlic sauce and fries. No cabbage.", type:"nonveg"},
+    {name:"Special Cheesy Jalapeno Shawarma", price:215, desc:"Tender marinated chicken on a spit fire, wrapped in pita with creamy garlic sauce and fries. No cabbage.", type:"nonveg"},
+    {name:"Special Chipotle Shawarma", price:215, desc:"Tender marinated chicken on a spit fire, wrapped in pita with creamy garlic sauce and fries. No cabbage.", type:"nonveg"},
+    {name:"Special Peri-Peri Shawarma", price:215, desc:"Tender marinated chicken on a spit fire, wrapped in pita with creamy garlic sauce and fries. No cabbage.", type:"nonveg"},
+    {name:"Special Shawarma", price:186, desc:"Tender marinated chicken on a spit fire, wrapped in pita with creamy garlic mayonnaise and fries. No cabbage.", type:"nonveg"},
+    {name:"Special Tex-Mex Shawarma", price:215, desc:"Tender marinated chicken on a spit fire, wrapped in pita with creamy garlic sauce and fries. No cabbage.", type:"nonveg"}
+  ],
+  fullmeat: [
+    {name:"Fiery Green Full Meat Shawarma", price:238, desc:"Fiery green full meat shawarma, all meat, no filler.", type:"nonveg"},
+    {name:"Full Meat BBQ Shawarma", price:238, desc:"Tender marinated chicken on a spit fire, wrapped in pita with creamy garlic sauce and fries. No cabbage or tomatoes.", type:"nonveg"},
+    {name:"Full Meat Cheesy Jalapeno Shawarma", price:238, desc:"Tender marinated chicken on a spit fire, wrapped in pita with creamy garlic sauce and fries. No cabbage or tomatoes.", type:"nonveg"},
+    {name:"Full Meat Chipotle Shawarma", price:238, desc:"Tender marinated chicken on a spit fire, wrapped in pita with creamy garlic mayonnaise and fries. No cabbage or tomato.", type:"nonveg"},
+    {name:"Full Meat Peri-Peri Shawarma", price:238, desc:"Tender marinated chicken on a spit fire, wrapped in pita with creamy garlic sauce and fries. No cabbage or tomatoes.", type:"nonveg"},
+    {name:"Full Meat Shawarma", price:215, desc:"Tender marinated chicken on a spit fire, wrapped in pita with creamy garlic mayonnaise and fries. No cabbage or tomato.", type:"nonveg"},
+    {name:"Full Meat Tex-Mex Shawarma", price:238, desc:"Tender marinated chicken on a spit fire, wrapped in pita with creamy garlic sauce and fries. No cabbage or tomatoes.", type:"nonveg"}
+  ],
+  plate: [
+    {name:"Full Meat Shawarma Plate", price:371, desc:"Tender marinated chicken on a spit fire, served with 2 pita breads, creamy garlic sauce and fries.", type:"nonveg"},
+    {name:"Regular Shawarma Plate", price:279, desc:"Tender marinated chicken on a spit fire, served with pita, creamy garlic sauce, fries, cabbage and tomatoes.", type:"nonveg"},
+    {name:"Special Chicken Shawarma Plate", price:320, desc:"Tender marinated chicken on a spit fire, served with 2 pita breads, creamy garlic mayonnaise, fries and tomatoes.", type:"nonveg"}
+  ],
+  grill: [
+    {name:"Al Faham Chicken", price:321, desc:"Whole grilled chicken, Arabian-style Al Faham marinade.", type:"nonveg"},
+    {name:"Grilled Chicken", price:325, desc:"Classic flame-grilled chicken.", type:"nonveg"},
+    {name:"Fiery Green Alfaham", price:350, desc:"Al Faham grilled chicken finished in a fiery green marinade.", type:"nonveg"}
+  ],
+  addon: [
+    {name:"Kubus", price:23, desc:"Warm Arabic pita bread, baked fresh.", type:"veg"},
+    {name:"Mayonnaise", price:56, desc:"Creamy garlic mayonnaise, on the side.", type:"veg"}
+  ]
+};
+
+const typeLabel = {veg:"Veg", nonveg:"Non-Veg", egg:"Contains Egg"};
+const grid = document.getElementById('menuGrid');
+
+function renderCategory(cat){
+  grid.innerHTML = "";
+  menuData[cat].forEach(item=>{
+    const card = document.createElement('div');
+    card.className = 'item-card show';
+    card.innerHTML = `
+      <div class="item-top">
+        <div class="item-name">${item.name}</div>
+        <div class="item-price">&#8377;${item.price.toFixed(2)}</div>
+      </div>
+      <div class="dot-row"><span class="dot ${item.type}"></span><span class="tag-${item.type}">${typeLabel[item.type]}</span></div>
+      <div class="item-desc">${item.desc}</div>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+document.querySelectorAll('.tab').forEach(tab=>{
+  tab.addEventListener('click', ()=>{
+    document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+    tab.classList.add('active');
+    renderCategory(tab.dataset.cat);
+  });
+});
+renderCategory('regular');
+
+const navToggle = document.getElementById('navToggle');
+const navMenu = document.getElementById('navMenu');
+navToggle.addEventListener('click', ()=> navMenu.classList.toggle('open'));
+navMenu.querySelectorAll('a').forEach(a=> a.addEventListener('click', ()=> navMenu.classList.remove('open')));
+</script>
+
+</body>
+</html>
